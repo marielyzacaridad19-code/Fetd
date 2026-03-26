@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- ETIQUETA: Página pública del catálogo para clientes (búsqueda, carrito y pedido por WhatsApp). -->
+<title>FETD Pro | Catálogo</title>
+    <link rel="stylesheet" href="catalog.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar container">
+        <div>
+          <p class="eyebrow">FETD Pro</p>
+          <h1>Catálogo digital para Frescos Caracas</h1>
+        </div>
+        <div class="topbar-actions">
+          <a class="button button-ghost" href="login/login.html">Acceso interno</a>
+          <a class="button" href="#catalogo">Ver productos</a>
+        </div>
+      </nav>
+
+      <section class="hero-content container">
+        <div>
+          <span class="badge">Pedidos por WhatsApp</span>
+          <h2>Compra fácil, rápido y directo desde tu teléfono.</h2>
+          <p>
+            Explora categorías, agrega productos al carrito y genera un mensaje automático
+            para enviar tu pedido al negocio.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#catalogo">Explorar catálogo</a>
+            <a class="button button-ghost" href="https://wa.me/584120000000" target="_blank" rel="noreferrer">WhatsApp</a>
+          </div>
+        </div>
+
+        <aside class="cart-card" aria-label="Resumen del carrito">
+          <div class="cart-card-header">
+            <h3>Tu pedido</h3>
+            <span id="cart-count">0 items</span>
+          </div>
+          <div id="cart-items" class="cart-items empty-state">
+            Agrega productos para preparar tu pedido.
+          </div>
+          <div class="cart-summary">
+            <div>
+              <span>Total estimado</span>
+              <strong id="cart-total">$0.00</strong>
+            </div>
+            <button id="send-order" class="button button-block" type="button">Enviar por WhatsApp</button>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main class="container page-content">
+      <section class="section-heading">
+        <div>
+          <p class="eyebrow">Catálogo cliente</p>
+          <h2 id="catalogo">Productos destacados</h2>
+        </div>
+        <label class="search-input">
+          <span>Buscar</span>
+          <input id="search-input" type="search" placeholder="Jamón, queso, promociones..." />
+        </label>
+      </section>
+
+      <section id="category-filters" class="chips" aria-label="Filtros por categoría"></section>
+
+      <section id="product-grid" class="product-grid" aria-live="polite"></section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

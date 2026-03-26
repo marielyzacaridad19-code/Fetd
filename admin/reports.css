@@ -1,0 +1,26 @@
+/* ETIQUETA: Estilos específicos del panel de reportes de administración. */
+@import url('../styles.css');
+
+/* Estilos elaborados de reportes */
+#report-cards .stat-card {
+  min-height: 148px;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  background: linear-gradient(180deg, #ffffff 0%, #f2f8ff 100%);
+}
+
+#report-cards .stat-card strong {
+  color: #1e40af;
+}
+
+.employee-grid {
+  align-items: start;
+}
+
+.employee-grid .summary-card {
+  border: 1px solid rgba(22, 163, 74, 0.24);
+  background: linear-gradient(180deg, #ffffff 0%, #effcf4 100%);
+}
+
+.employee-grid .summary-card .activity-row {
+  align-items: center;
+}

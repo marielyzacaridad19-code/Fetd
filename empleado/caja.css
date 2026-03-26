@@ -1,0 +1,33 @@
+/* ETIQUETA: Estilos específicos del módulo de caja/POS para empleados. */
+@import url('../styles.css');
+
+/* Estilos elaborados de caja */
+.pos-layout .table-card {
+  border: 1px solid rgba(37, 99, 235, 0.18);
+}
+
+#pos-products .table-row {
+  align-items: center;
+}
+
+#pos-products .button.add-product {
+  min-height: 36px;
+  padding: 0.45rem 0.85rem;
+}
+
+#pos-cart .activity-row {
+  align-items: center;
+}
+
+.summary-card {
+  border: 1px solid rgba(16, 185, 129, 0.24);
+  background: linear-gradient(180deg, #ffffff 0%, #f2fff9 100%);
+}
+
+#complete-sale {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+}
+
+#complete-sale:hover {
+  background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- ETIQUETA: Módulo POS de caja para ventas rápidas, carrito y registro de pago. -->
+<title>FETD Pro | Caja</title>
+    <link rel="stylesheet" href="caja.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <p class="eyebrow">FETD Pro</p>
+        <h2>Caja / Empleado</h2>
+        <p class="small-text">Flujo optimizado para ventas rápidas y controladas.</p>
+        <nav>
+          <a class="active" href="caja.html">Caja</a>
+          <a href="../login/login.html">Cerrar sesión</a>
+        </nav>
+      </aside>
+
+      <main class="main-panel">
+        <section class="section-heading">
+          <div>
+            <p class="eyebrow">POS MVP</p>
+            <h1>Venta rápida en mostrador</h1>
+            <p class="helper-text">Busca productos, arma carrito, aplica pagos mixtos y registra la venta.</p>
+          </div>
+          <div class="page-actions">
+            <button class="button button-ghost" type="button">Abrir caja</button>
+            <button class="button" type="button">Cerrar turno</button>
+          </div>
+        </section>
+
+        <section class="pos-layout">
+          <article class="table-card">
+            <header>
+              <p class="eyebrow">Productos</p>
+              <h2>Catálogo de caja</h2>
+            </header>
+            <label class="field field-offset">
+              Buscar producto
+              <input id="pos-search" type="search" placeholder="Jamón, queso, combo..." />
+            </label>
+            <div id="pos-products" class="table-list"></div>
+          </article>
+
+          <aside class="summary-card">
+            <header>
+              <p class="eyebrow">Carrito y pago</p>
+              <h2>Resumen de venta</h2>
+            </header>
+            <div id="pos-cart" class="timeline-list empty-state">Selecciona productos para comenzar la venta.</div>
+            <div class="form-grid form-spaced">
+              <label class="field">Método de pago
+                <select id="payment-method">
+                  <option value="Mixto">Mixto</option>
+                  <option value="USD efectivo">USD efectivo</option>
+                  <option value="Bs efectivo">Bs efectivo</option>
+                  <option value="Pago móvil">Pago móvil</option>
+                  <option value="Transferencia">Transferencia</option>
+                </select>
+              </label>
+              <label class="field">Monto USD <input id="amount-usd" type="number" min="0" step="0.01" value="0" /></label>
+              <label class="field">Monto Bs <input id="amount-bs" type="number" min="0" step="0.01" value="0" /></label>
+              <div class="notice info">Tasa BCV usada en la venta: <strong id="bcv-rate">Bs. 68.80</strong></div>
+              <button id="complete-sale" class="button button-block" type="button">Registrar venta</button>
+              <p id="sale-message" class="helper-text"></p>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="ventas.js"></script>
+  </body>
+</html>

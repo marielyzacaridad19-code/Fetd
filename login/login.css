@@ -1,0 +1,100 @@
+/* ETIQUETA: Estilos específicos de la página de login. */
+@import url('../styles.css');
+
+/* Rediseño del login con panel doble: acceso + control de usuarios */
+.login-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(300px, 0.95fr) minmax(0, 1.35fr);
+  background: linear-gradient(180deg, #eef5ff 0%, #ffffff 100%);
+}
+
+.login-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 3rem;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.28), transparent 32%),
+    radial-gradient(circle at 88% 12%, rgba(14, 165, 233, 0.22), transparent 38%),
+    linear-gradient(165deg, #0f172a 0%, #1d4ed8 52%, #0369a1 100%);
+  color: #fff;
+}
+
+.login-hero::after {
+  content: '';
+  position: absolute;
+  inset: auto -90px -130px auto;
+  width: 260px;
+  height: 260px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.login-panel {
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.login-stack {
+  width: min(900px, 100%);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.login-card {
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  box-shadow: 0 20px 36px rgba(15, 23, 42, 0.1);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.login-card .button[type='submit'],
+#save-user {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+}
+
+.login-card .button[type='submit']:hover,
+#save-user:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
+}
+
+.user-list-wrap {
+  border-top: 1px solid #dbe3f0;
+  padding-top: 0.75rem;
+}
+
+.user-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.user-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem;
+  border: 1px solid #dbe3f0;
+  border-radius: 0.8rem;
+  background: #fff;
+}
+
+.user-row .button {
+  min-height: 34px;
+  padding: 0.35rem 0.75rem;
+}
+
+@media (max-width: 980px) {
+  .login-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .login-hero {
+    padding: 2rem;
+  }
+
+  .login-panel {
+    padding: 1rem;
+  }
+}

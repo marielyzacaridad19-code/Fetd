@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- ETIQUETA: Módulo de inventario para registrar entradas y monitorear stock/movimientos. -->
+<title>FETD Pro | Inventario</title>
+    <link rel="stylesheet" href="inventory.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <p class="eyebrow">FETD Pro</p>
+        <h2>Inventario</h2>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a class="active" href="inventory.html">Inventario</a>
+          <a href="reports.html">Reportes</a>
+          <a href="../login/login.html">Cerrar sesión</a>
+        </nav>
+      </aside>
+
+      <main class="main-panel">
+        <section class="section-heading">
+          <div>
+            <p class="eyebrow">Inventario y compras</p>
+            <h1>Control básico del stock</h1>
+            <p class="helper-text">Base del MVP para crear productos, revisar niveles y registrar entradas.</p>
+          </div>
+          <div class="page-actions">
+            <button class="button" type="button">Cargar Excel</button>
+            <button class="button button-ghost" type="button">Nuevo producto</button>
+          </div>
+        </section>
+
+        <section class="inventory-layout">
+          <article class="form-card">
+            <header>
+              <p class="eyebrow">Registro rápido</p>
+              <h2>Nueva entrada</h2>
+            </header>
+            <form class="form-grid">
+              <label class="field">Producto <input type="text" placeholder="Jamón de pierna premium" /></label>
+              <label class="field">Cantidad <input type="number" placeholder="10" /></label>
+              <label class="field">Lote <input type="text" placeholder="L-2303" /></label>
+              <label class="field">Vencimiento <input type="date" /></label>
+              <button class="button" type="button">Guardar compra</button>
+            </form>
+          </article>
+
+          <article class="table-card">
+            <header>
+              <p class="eyebrow">Stock actual</p>
+              <h2>Productos monitoreados</h2>
+            </header>
+            <div id="inventory-products" class="table-list"></div>
+          </article>
+
+          <article class="summary-card">
+            <header>
+              <p class="eyebrow">Movimientos</p>
+              <h2>Trazabilidad</h2>
+            </header>
+            <div id="inventory-movements" class="timeline-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="inventory.js"></script>
+  </body>
+</html>

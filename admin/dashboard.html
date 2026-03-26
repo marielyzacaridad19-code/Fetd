@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- ETIQUETA: Panel principal de administración con métricas, ventas recientes y alertas. -->
+<title>FETD Pro | Panel administrador</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <p class="eyebrow">FETD Pro</p>
+        <h2>Administrador</h2>
+        <p class="small-text">Visión completa del negocio y alertas operativas.</p>
+        <nav>
+          <a class="active" href="dashboard.html">Dashboard</a>
+          <a href="inventory.html">Inventario</a>
+          <a href="reports.html">Reportes</a>
+          <a href="../login/login.html">Cerrar sesión</a>
+        </nav>
+      </aside>
+
+      <main class="main-panel">
+        <section class="section-heading">
+          <div>
+            <p class="eyebrow">Resumen general</p>
+            <h1>Centro de control de Frescos Caracas</h1>
+            <p class="helper-text">Monitorea ventas, inventario, alertas y desempeño del equipo en tiempo real.</p>
+          </div>
+          <div class="page-actions">
+            <a class="button" href="inventory.html">Registrar compra</a>
+            <a class="button button-ghost" href="reports.html">Ver reportes</a>
+          </div>
+        </section>
+
+        <section id="admin-stats" class="stats-grid"></section>
+
+        <section class="dashboard-grid dashboard-columns">
+          <article class="table-card">
+            <header>
+              <p class="eyebrow">Ventas recientes</p>
+              <h2>Actividad de caja</h2>
+            </header>
+            <div id="recent-sales" class="table-list"></div>
+          </article>
+
+          <article class="summary-card">
+            <header>
+              <p class="eyebrow">Alertas</p>
+              <h2>Atención prioritaria</h2>
+            </header>
+            <div id="alerts-list" class="timeline-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>

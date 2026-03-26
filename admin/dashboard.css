@@ -1,0 +1,32 @@
+/* ETIQUETA: Estilos específicos del panel dashboard de administración. */
+@import url('../styles.css');
+
+/* Estilos elaborados del dashboard admin */
+.main-panel {
+  background:
+    radial-gradient(circle at 100% -20%, rgba(59, 130, 246, 0.14), transparent 36%),
+    radial-gradient(circle at -5% 10%, rgba(14, 165, 233, 0.08), transparent 32%);
+}
+
+#admin-stats .stat-card {
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#admin-stats .stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 28px rgba(37, 99, 235, 0.14);
+}
+
+#recent-sales .table-row,
+#alerts-list .activity-row {
+  align-items: center;
+}
+
+#alerts-list .status.warning {
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+#alerts-list .status.danger {
+  border: 1px solid rgba(220, 38, 38, 0.35);
+}

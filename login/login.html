@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ETIQUETA: Pantalla de acceso interno para seleccionar rol y entrar a módulos del sistema. -->
+    <title>FETD Pro | Login</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <main class="login-shell">
+      <section class="login-hero">
+        <p class="eyebrow">Acceso seguro</p>
+        <h1>Controla accesos y entra al sistema con usuarios reales del negocio.</h1>
+        <p>
+          Ahora puedes crear tus propios usuarios con contraseña y rol (admin o caja) para
+          llevar control interno desde este MVP.
+        </p>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="label">Gestión local</span>
+            <strong>Usuarios guardados</strong>
+            <p class="small-text">Se guardan en tu navegador para pruebas y control diario.</p>
+          </article>
+          <article class="stat-card">
+            <span class="label">Ingreso</span>
+            <strong>Por credenciales</strong>
+            <p class="small-text">Valida usuario y contraseña antes de redirigir por rol.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="login-panel">
+        <div class="login-stack">
+          <form id="login-form" class="login-card form-grid">
+            <div>
+              <p class="eyebrow">Login</p>
+              <h2>Entrar al sistema</h2>
+              <p class="helper-text">Ingresa con un usuario creado en el panel de control de accesos.</p>
+            </div>
+
+            <label class="field">
+              Usuario
+              <input id="username" type="text" placeholder="caja1" required />
+            </label>
+
+            <label class="field">
+              Contraseña
+              <input id="password" type="password" placeholder="••••••••" required />
+            </label>
+
+            <button class="button button-block" type="submit">Ingresar al sistema</button>
+            <a class="button button-ghost button-block" href="../index.html">Ver catálogo cliente</a>
+            <p id="login-message" class="helper-text"></p>
+          </form>
+
+          <section class="login-card form-grid" aria-label="Control de usuarios">
+            <div>
+              <p class="eyebrow">Control de accesos</p>
+              <h2>Crear usuario y contraseña</h2>
+              <p class="helper-text">Define quién entra y con qué rol. Puedes eliminar usuarios cuando quieras.</p>
+            </div>
+
+            <label class="field">
+              Nuevo usuario
+              <input id="new-username" type="text" placeholder="admin1" />
+            </label>
+
+            <label class="field">
+              Nueva contraseña
+              <input id="new-password" type="password" placeholder="mínimo 4 caracteres" />
+            </label>
+
+            <label class="field">
+              Rol del usuario
+              <select id="new-role">
+                <option value="admin">Administrador</option>
+                <option value="empleado">Empleado / Caja</option>
+              </select>
+            </label>
+
+            <button id="save-user" class="button button-block" type="button">Guardar usuario</button>
+            <p id="user-message" class="helper-text"></p>
+
+            <div class="user-list-wrap">
+              <p class="eyebrow">Usuarios activos</p>
+              <div id="user-list" class="user-list empty-state">No hay usuarios registrados todavía.</div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="login.js"></script>
+  </body>
+</html>

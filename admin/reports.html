@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- ETIQUETA: Módulo de reportes para revisar ventas, inventario y rendimiento. -->
+<title>FETD Pro | Reportes</title>
+    <link rel="stylesheet" href="reports.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <p class="eyebrow">FETD Pro</p>
+        <h2>Reportes</h2>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="inventory.html">Inventario</a>
+          <a class="active" href="reports.html">Reportes</a>
+          <a href="../login/login.html">Cerrar sesión</a>
+        </nav>
+      </aside>
+
+      <main class="main-panel">
+        <section class="section-heading">
+          <div>
+            <p class="eyebrow">Inteligencia del negocio</p>
+            <h1>Vista inicial de reportes</h1>
+            <p class="helper-text">El administrador concentra ventas, inventario, vencimientos y ganancias del MVP.</p>
+          </div>
+        </section>
+
+        <section id="report-cards" class="report-grid"></section>
+        <section class="employee-grid spaced-top">
+          <article class="table-card">
+            <header>
+              <p class="eyebrow">Ventas por empleado</p>
+              <h2>Rendimiento del equipo</h2>
+            </header>
+            <div id="employee-list" class="table-list"></div>
+          </article>
+          <article class="summary-card">
+            <header>
+              <p class="eyebrow">Ganancias</p>
+              <h2>Resumen rápido</h2>
+            </header>
+            <div class="timeline-list">
+              <div class="activity-row"><strong>Utilidad diaria</strong><span>$138.20</span></div>
+              <div class="activity-row"><strong>Margen promedio</strong><span>32%</span></div>
+              <div class="activity-row"><strong>Productos por vencer</strong><span>3</span></div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="reports.js"></script>
+  </body>
+</html>

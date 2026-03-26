@@ -1,0 +1,41 @@
+/* ETIQUETA: Estilos específicos del panel de inventario de administración. */
+@import url('../styles.css');
+
+/* Estilos elaborados de inventario */
+#inventory-products .table-row {
+  align-items: center;
+}
+
+#inventory-products .status {
+  min-width: 90px;
+  justify-content: center;
+}
+
+.form-card {
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+}
+
+.form-card .button {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+}
+
+.form-card .button:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+}
+
+#inventory-movements .activity-row {
+  position: relative;
+  padding-left: 0.75rem;
+}
+
+#inventory-movements .activity-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2563eb;
+}
